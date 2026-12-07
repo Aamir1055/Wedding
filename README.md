@@ -12,8 +12,8 @@ Open `dist/index.html` in a browser. No build step or dependencies.
 Requires a running Nginx. Creates its own site (`/etc/nginx/conf.d/ring-ceremony-invitation.conf`, files in `/var/www/ring-ceremony-invitation`) for **samarthapurva.publicvm.com** and leaves other sites untouched. Point the domain's DNS A record to `136.244.85.226` first.
 
 ```bash
-git clone https://github.com/Aamir1055/samarthapurva.git /root/samarthapurva
-cd /root/samarthapurva
+git clone https://github.com/Aamir1055/Wedding.git /root/Wedding
+cd /root/Wedding
 bash deploy/install.sh
 bash deploy/https.sh
 ```
@@ -21,5 +21,5 @@ bash deploy/https.sh
 `https.sh` needs Certbot and asks for an email address and terms acceptance. For later updates:
 
 ```bash
-cd /root/samarthapurva && git pull && bash deploy/install.sh
+cd /root/Wedding && git pull && bash deploy/install.sh
 ```
