@@ -1,0 +1,8 @@
+.env
+.env.*
+*.pem
+*.key
+*.tar.gz
+node_modules/
+.chrome-qa*/
+.DS_Store
